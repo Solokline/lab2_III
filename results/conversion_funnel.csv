@@ -1,0 +1,4 @@
+stage,sessions,conversion_from_previous,conversion_from_start
+session_start,40,1.0,1.0
+checkpoint,32,0.8,0.8
+level_complete,22,0.6875,0.55

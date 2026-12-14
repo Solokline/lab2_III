@@ -1,0 +1,217 @@
+{"level": "L1", "session_id": "e984e76111904f68bf39b848034db617", "player_id": "p1", "event_type": "session_start", "ts": 1796116200.0}
+{"level": "L1", "x": 27.5, "y": 22.32, "cause": "spikes", "session_id": "e984e76111904f68bf39b848034db617", "player_id": "p1", "event_type": "death", "ts": 1796116215.7503226}
+{"level": "L1", "reason": "quit", "session_id": "e984e76111904f68bf39b848034db617", "player_id": "p1", "event_type": "session_end", "ts": 1796116276.3522918}
+{"level": "L1", "session_id": "d11fb8c4e90a4a3bbb15e6043a1e89bc", "player_id": "p2", "event_type": "session_start", "ts": 1796118180.0}
+{"level": "L1", "x": 3.18, "y": 9.37, "cause": "enemy", "session_id": "d11fb8c4e90a4a3bbb15e6043a1e89bc", "player_id": "p2", "event_type": "death", "ts": 1796118212.7147753}
+{"level": "L1", "x": 2.65, "y": 19.88, "session_id": "d11fb8c4e90a4a3bbb15e6043a1e89bc", "player_id": "p2", "event_type": "checkpoint", "ts": 1796118237.821881}
+{"level": "L1", "time_s": 126.81, "session_id": "d11fb8c4e90a4a3bbb15e6043a1e89bc", "player_id": "p2", "event_type": "level_complete", "ts": 1796118306.8149474}
+{"level": "L2", "reason": "completed", "session_id": "d11fb8c4e90a4a3bbb15e6043a1e89bc", "player_id": "p2", "event_type": "session_end", "ts": 1796118359.5114362}
+{"level": "L1", "session_id": "e5bc3f15172f4c8093fcdd4d088b14b8", "player_id": "p3", "event_type": "session_start", "ts": 1796119980.0}
+{"level": "L1", "x": 80.94, "y": 0.65, "cause": "enemy", "session_id": "e5bc3f15172f4c8093fcdd4d088b14b8", "player_id": "p3", "event_type": "death", "ts": 1796120012.6779704}
+{"level": "L1", "x": 34.03, "y": 15.55, "cause": "fall", "session_id": "e5bc3f15172f4c8093fcdd4d088b14b8", "player_id": "p3", "event_type": "death", "ts": 1796120048.6221523}
+{"level": "L1", "x": 37.99, "y": 35.9, "session_id": "e5bc3f15172f4c8093fcdd4d088b14b8", "player_id": "p3", "event_type": "checkpoint", "ts": 1796120065.6663578}
+{"level": "L1", "time_s": 136.3, "session_id": "e5bc3f15172f4c8093fcdd4d088b14b8", "player_id": "p3", "event_type": "level_complete", "ts": 1796120116.3037012}
+{"level": "L2", "reason": "completed", "session_id": "e5bc3f15172f4c8093fcdd4d088b14b8", "player_id": "p3", "event_type": "session_end", "ts": 1796120152.1749532}
+{"level": "L1", "session_id": "51a21d9b255b4e8b9e28f3d2896fe978", "player_id": "p4", "event_type": "session_start", "ts": 1796121900.0}
+{"level": "L1", "x": 12.48, "y": 92.23, "cause": "spikes", "session_id": "51a21d9b255b4e8b9e28f3d2896fe978", "player_id": "p4", "event_type": "death", "ts": 1796121928.7827463}
+{"level": "L1", "x": 82.94, "y": 61.85, "cause": "fall", "session_id": "51a21d9b255b4e8b9e28f3d2896fe978", "player_id": "p4", "event_type": "death", "ts": 1796121960.3439653}
+{"level": "L1", "x": 70.46, "y": 4.58, "cause": "enemy", "session_id": "51a21d9b255b4e8b9e28f3d2896fe978", "player_id": "p4", "event_type": "death", "ts": 1796121992.6645296}
+{"level": "L1", "x": 98.52, "y": 85.53, "session_id": "51a21d9b255b4e8b9e28f3d2896fe978", "player_id": "p4", "event_type": "checkpoint", "ts": 1796122023.1258965}
+{"level": "L1", "reason": "quit", "session_id": "51a21d9b255b4e8b9e28f3d2896fe978", "player_id": "p4", "event_type": "session_end", "ts": 1796122095.1149166}
+{"level": "L1", "session_id": "4df9c7e4935946c59ca9b8672c53fb11", "player_id": "p5", "event_type": "session_start", "ts": 1796124360.0}
+{"level": "L1", "x": 83.41, "y": 16.27, "cause": "fall", "session_id": "4df9c7e4935946c59ca9b8672c53fb11", "player_id": "p5", "event_type": "death", "ts": 1796124388.602309}
+{"level": "L1", "x": 26.7, "y": 93.67, "cause": "spikes", "session_id": "4df9c7e4935946c59ca9b8672c53fb11", "player_id": "p5", "event_type": "death", "ts": 1796124409.8875198}
+{"level": "L1", "x": 17.11, "y": 72.91, "session_id": "4df9c7e4935946c59ca9b8672c53fb11", "player_id": "p5", "event_type": "checkpoint", "ts": 1796124437.07014}
+{"level": "L1", "time_s": 116.87, "session_id": "4df9c7e4935946c59ca9b8672c53fb11", "player_id": "p5", "event_type": "level_complete", "ts": 1796124476.8742895}
+{"level": "L2", "x": 98.95, "y": 64.0, "cause": "enemy", "session_id": "4df9c7e4935946c59ca9b8672c53fb11", "player_id": "p5", "event_type": "death", "ts": 1796124497.566121}
+{"level": "L2", "reason": "completed", "session_id": "4df9c7e4935946c59ca9b8672c53fb11", "player_id": "p5", "event_type": "session_end", "ts": 1796124558.642976}
+{"level": "L1", "session_id": "8a6b823ad462462f9a23e735728c143f", "player_id": "p6", "event_type": "session_start", "ts": 1796126100.0}
+{"level": "L1", "x": 80.5, "y": 40.12, "cause": "spikes", "session_id": "8a6b823ad462462f9a23e735728c143f", "player_id": "p6", "event_type": "death", "ts": 1796126139.6540778}
+{"level": "L1", "reason": "quit", "session_id": "8a6b823ad462462f9a23e735728c143f", "player_id": "p6", "event_type": "session_end", "ts": 1796126172.3130484}
+{"level": "L1", "session_id": "8e186f5751554ec08562000fbe81f2ae", "player_id": "p7", "event_type": "session_start", "ts": 1796128740.0}
+{"level": "L1", "x": 65.54, "y": 39.56, "cause": "trap", "session_id": "8e186f5751554ec08562000fbe81f2ae", "player_id": "p7", "event_type": "death", "ts": 1796128764.4403365}
+{"level": "L1", "x": 13.96, "y": 74.5, "cause": "fall", "session_id": "8e186f5751554ec08562000fbe81f2ae", "player_id": "p7", "event_type": "death", "ts": 1796128783.726484}
+{"level": "L1", "x": 42.84, "y": 58.35, "cause": "fall", "session_id": "8e186f5751554ec08562000fbe81f2ae", "player_id": "p7", "event_type": "death", "ts": 1796128821.1368985}
+{"level": "L1", "x": 99.75, "y": 50.95, "session_id": "8e186f5751554ec08562000fbe81f2ae", "player_id": "p7", "event_type": "checkpoint", "ts": 1796128840.5233138}
+{"level": "L1", "reason": "quit", "session_id": "8e186f5751554ec08562000fbe81f2ae", "player_id": "p7", "event_type": "session_end", "ts": 1796128865.9778786}
+{"level": "L1", "session_id": "aae24bb4eaae48d99df16084cc036744", "player_id": "p8", "event_type": "session_start", "ts": 1796130300.0}
+{"level": "L1", "x": 16.0, "y": 68.05, "cause": "spikes", "session_id": "aae24bb4eaae48d99df16084cc036744", "player_id": "p8", "event_type": "death", "ts": 1796130319.5852396}
+{"level": "L1", "x": 59.59, "y": 46.8, "session_id": "aae24bb4eaae48d99df16084cc036744", "player_id": "p8", "event_type": "checkpoint", "ts": 1796130342.2805858}
+{"level": "L1", "time_s": 87.37, "session_id": "aae24bb4eaae48d99df16084cc036744", "player_id": "p8", "event_type": "level_complete", "ts": 1796130387.365433}
+{"level": "L2", "reason": "completed", "session_id": "aae24bb4eaae48d99df16084cc036744", "player_id": "p8", "event_type": "session_end", "ts": 1796130440.5589867}
+{"level": "L1", "session_id": "ffc84c45628c450c9dee3bed57b8d4ab", "player_id": "p1", "event_type": "session_start", "ts": 1796202000.0}
+{"level": "L1", "x": 68.17, "y": 53.7, "cause": "fall", "session_id": "ffc84c45628c450c9dee3bed57b8d4ab", "player_id": "p1", "event_type": "death", "ts": 1796202036.6216545}
+{"level": "L1", "x": 34.02, "y": 29.35, "cause": "enemy", "session_id": "ffc84c45628c450c9dee3bed57b8d4ab", "player_id": "p1", "event_type": "death", "ts": 1796202074.6796165}
+{"level": "L1", "x": 95.38, "y": 87.59, "cause": "fall", "session_id": "ffc84c45628c450c9dee3bed57b8d4ab", "player_id": "p1", "event_type": "death", "ts": 1796202103.2913277}
+{"level": "L1", "x": 76.2, "y": 50.77, "session_id": "ffc84c45628c450c9dee3bed57b8d4ab", "player_id": "p1", "event_type": "checkpoint", "ts": 1796202137.7290897}
+{"level": "L1", "time_s": 174.11, "session_id": "ffc84c45628c450c9dee3bed57b8d4ab", "player_id": "p1", "event_type": "level_complete", "ts": 1796202174.113739}
+{"level": "L2", "x": 84.17, "y": 50.77, "cause": "enemy", "session_id": "ffc84c45628c450c9dee3bed57b8d4ab", "player_id": "p1", "event_type": "death", "ts": 1796202198.493242}
+{"level": "L2", "reason": "completed", "session_id": "ffc84c45628c450c9dee3bed57b8d4ab", "player_id": "p1", "event_type": "session_end", "ts": 1796202227.663598}
+{"level": "L1", "session_id": "b82c3aeeb00a46eaaa77c30300b61a79", "player_id": "p2", "event_type": "session_start", "ts": 1796204220.0}
+{"level": "L1", "x": 92.24, "y": 91.85, "cause": "fall", "session_id": "b82c3aeeb00a46eaaa77c30300b61a79", "player_id": "p2", "event_type": "death", "ts": 1796204263.6049924}
+{"level": "L1", "x": 11.19, "y": 36.3, "cause": "fall", "session_id": "b82c3aeeb00a46eaaa77c30300b61a79", "player_id": "p2", "event_type": "death", "ts": 1796204293.2631636}
+{"level": "L1", "x": 24.09, "y": 56.74, "cause": "spikes", "session_id": "b82c3aeeb00a46eaaa77c30300b61a79", "player_id": "p2", "event_type": "death", "ts": 1796204315.4467328}
+{"level": "L1", "x": 48.6, "y": 6.92, "session_id": "b82c3aeeb00a46eaaa77c30300b61a79", "player_id": "p2", "event_type": "checkpoint", "ts": 1796204332.1598017}
+{"level": "L1", "reason": "quit", "session_id": "b82c3aeeb00a46eaaa77c30300b61a79", "player_id": "p2", "event_type": "session_end", "ts": 1796204397.7959316}
+{"level": "L1", "session_id": "c6987da17bcc48bc9e37a2cce7fb55f6", "player_id": "p3", "event_type": "session_start", "ts": 1796206320.0}
+{"level": "L1", "x": 94.68, "y": 16.51, "cause": "trap", "session_id": "c6987da17bcc48bc9e37a2cce7fb55f6", "player_id": "p3", "event_type": "death", "ts": 1796206354.7925246}
+{"level": "L1", "reason": "quit", "session_id": "c6987da17bcc48bc9e37a2cce7fb55f6", "player_id": "p3", "event_type": "session_end", "ts": 1796206432.654299}
+{"level": "L1", "session_id": "2b1bc959aa304d31be721a286e1f4e5e", "player_id": "p4", "event_type": "session_start", "ts": 1796208780.0}
+{"level": "L1", "x": 71.29, "y": 39.9, "cause": "fall", "session_id": "2b1bc959aa304d31be721a286e1f4e5e", "player_id": "p4", "event_type": "death", "ts": 1796208815.696029}
+{"level": "L1", "x": 51.76, "y": 12.1, "cause": "enemy", "session_id": "2b1bc959aa304d31be721a286e1f4e5e", "player_id": "p4", "event_type": "death", "ts": 1796208843.8390315}
+{"level": "L1", "x": 2.1, "y": 55.39, "cause": "enemy", "session_id": "2b1bc959aa304d31be721a286e1f4e5e", "player_id": "p4", "event_type": "death", "ts": 1796208860.7598083}
+{"level": "L1", "x": 70.78, "y": 5.89, "session_id": "2b1bc959aa304d31be721a286e1f4e5e", "player_id": "p4", "event_type": "checkpoint", "ts": 1796208875.903625}
+{"level": "L1", "time_s": 129.95, "session_id": "2b1bc959aa304d31be721a286e1f4e5e", "player_id": "p4", "event_type": "level_complete", "ts": 1796208909.9476447}
+{"level": "L2", "reason": "completed", "session_id": "2b1bc959aa304d31be721a286e1f4e5e", "player_id": "p4", "event_type": "session_end", "ts": 1796208931.8324223}
+{"level": "L1", "session_id": "66228ded95164cff918dc959070d5597", "player_id": "p5", "event_type": "session_start", "ts": 1796210700.0}
+{"level": "L1", "x": 27.85, "y": 48.54, "cause": "enemy", "session_id": "66228ded95164cff918dc959070d5597", "player_id": "p5", "event_type": "death", "ts": 1796210730.4246836}
+{"level": "L1", "x": 88.24, "y": 57.62, "session_id": "66228ded95164cff918dc959070d5597", "player_id": "p5", "event_type": "checkpoint", "ts": 1796210759.8917348}
+{"level": "L1", "reason": "quit", "session_id": "66228ded95164cff918dc959070d5597", "player_id": "p5", "event_type": "session_end", "ts": 1796210794.4715693}
+{"level": "L1", "session_id": "8fe6c9bda37348c1bd64b7f7f83be0f8", "player_id": "p6", "event_type": "session_start", "ts": 1796288820.0}
+{"level": "L1", "x": 9.69, "y": 43.11, "cause": "trap", "session_id": "8fe6c9bda37348c1bd64b7f7f83be0f8", "player_id": "p6", "event_type": "death", "ts": 1796288840.7122974}
+{"level": "L1", "x": 86.38, "y": 5.42, "cause": "spikes", "session_id": "8fe6c9bda37348c1bd64b7f7f83be0f8", "player_id": "p6", "event_type": "death", "ts": 1796288868.0453658}
+{"level": "L1", "x": 72.82, "y": 80.06, "session_id": "8fe6c9bda37348c1bd64b7f7f83be0f8", "player_id": "p6", "event_type": "checkpoint", "ts": 1796288884.2576194}
+{"level": "L1", "time_s": 100.81, "session_id": "8fe6c9bda37348c1bd64b7f7f83be0f8", "player_id": "p6", "event_type": "level_complete", "ts": 1796288920.8137612}
+{"level": "L2", "reason": "completed", "session_id": "8fe6c9bda37348c1bd64b7f7f83be0f8", "player_id": "p6", "event_type": "session_end", "ts": 1796288952.3091655}
+{"level": "L1", "session_id": "b9d73ade9e9746d8af581414e889b643", "player_id": "p1", "event_type": "session_start", "ts": 1796290980.0}
+{"level": "L1", "x": 18.35, "y": 46.26, "cause": "spikes", "session_id": "b9d73ade9e9746d8af581414e889b643", "player_id": "p1", "event_type": "death", "ts": 1796290999.205469}
+{"level": "L1", "x": 86.13, "y": 55.03, "cause": "spikes", "session_id": "b9d73ade9e9746d8af581414e889b643", "player_id": "p1", "event_type": "death", "ts": 1796291027.4993913}
+{"level": "L1", "x": 54.06, "y": 1.48, "session_id": "b9d73ade9e9746d8af581414e889b643", "player_id": "p1", "event_type": "checkpoint", "ts": 1796291055.5422893}
+{"level": "L1", "time_s": 111.14, "session_id": "b9d73ade9e9746d8af581414e889b643", "player_id": "p1", "event_type": "level_complete", "ts": 1796291091.1380558}
+{"level": "L2", "reason": "completed", "session_id": "b9d73ade9e9746d8af581414e889b643", "player_id": "p1", "event_type": "session_end", "ts": 1796291156.351986}
+{"level": "L1", "session_id": "2906093c7f7042b8acae4007dbc05a2d", "player_id": "p4", "event_type": "session_start", "ts": 1796292780.0}
+{"level": "L1", "x": 48.14, "y": 86.47, "cause": "spikes", "session_id": "2906093c7f7042b8acae4007dbc05a2d", "player_id": "p4", "event_type": "death", "ts": 1796292807.1924217}
+{"level": "L1", "reason": "quit", "session_id": "2906093c7f7042b8acae4007dbc05a2d", "player_id": "p4", "event_type": "session_end", "ts": 1796292837.070649}
+{"level": "L1", "session_id": "f25e8197631e431dadda5ed47d13fe1d", "player_id": "p7", "event_type": "session_start", "ts": 1796294700.0}
+{"level": "L1", "x": 78.41, "y": 45.5, "cause": "trap", "session_id": "f25e8197631e431dadda5ed47d13fe1d", "player_id": "p7", "event_type": "death", "ts": 1796294722.9560916}
+{"level": "L1", "x": 73.05, "y": 78.34, "cause": "trap", "session_id": "f25e8197631e431dadda5ed47d13fe1d", "player_id": "p7", "event_type": "death", "ts": 1796294758.8538368}
+{"level": "L1", "x": 29.67, "y": 96.87, "session_id": "f25e8197631e431dadda5ed47d13fe1d", "player_id": "p7", "event_type": "checkpoint", "ts": 1796294776.9497733}
+{"level": "L1", "time_s": 141.7, "session_id": "f25e8197631e431dadda5ed47d13fe1d", "player_id": "p7", "event_type": "level_complete", "ts": 1796294841.7005908}
+{"level": "L2", "x": 74.8, "y": 5.72, "cause": "trap", "session_id": "f25e8197631e431dadda5ed47d13fe1d", "player_id": "p7", "event_type": "death", "ts": 1796294864.833519}
+{"level": "L2", "reason": "completed", "session_id": "f25e8197631e431dadda5ed47d13fe1d", "player_id": "p7", "event_type": "session_end", "ts": 1796294915.0045419}
+{"level": "L1", "session_id": "d5cc3c9843374cf5b35066010b6889ca", "player_id": "p2", "event_type": "session_start", "ts": 1796297280.0}
+{"level": "L1", "x": 50.78, "y": 85.13, "cause": "spikes", "session_id": "d5cc3c9843374cf5b35066010b6889ca", "player_id": "p2", "event_type": "death", "ts": 1796297296.7063873}
+{"level": "L1", "x": 67.52, "y": 23.52, "session_id": "d5cc3c9843374cf5b35066010b6889ca", "player_id": "p2", "event_type": "checkpoint", "ts": 1796297323.6070895}
+{"level": "L1", "time_s": 80.8, "session_id": "d5cc3c9843374cf5b35066010b6889ca", "player_id": "p2", "event_type": "level_complete", "ts": 1796297360.8002863}
+{"level": "L2", "reason": "completed", "session_id": "d5cc3c9843374cf5b35066010b6889ca", "player_id": "p2", "event_type": "session_end", "ts": 1796297434.2175252}
+{"level": "L1", "session_id": "4b20853dedd845c9adbff2064264e2e4", "player_id": "p5", "event_type": "session_start", "ts": 1796299080.0}
+{"level": "L1", "x": 61.94, "y": 41.92, "cause": "fall", "session_id": "4b20853dedd845c9adbff2064264e2e4", "player_id": "p5", "event_type": "death", "ts": 1796299112.8355746}
+{"level": "L1", "x": 20.43, "y": 71.62, "cause": "enemy", "session_id": "4b20853dedd845c9adbff2064264e2e4", "player_id": "p5", "event_type": "death", "ts": 1796299155.8767624}
+{"level": "L1", "x": 13.09, "y": 64.55, "cause": "trap", "session_id": "4b20853dedd845c9adbff2064264e2e4", "player_id": "p5", "event_type": "death", "ts": 1796299178.8451977}
+{"level": "L1", "x": 75.19, "y": 7.25, "session_id": "4b20853dedd845c9adbff2064264e2e4", "player_id": "p5", "event_type": "checkpoint", "ts": 1796299200.1687417}
+{"level": "L1", "reason": "quit", "session_id": "4b20853dedd845c9adbff2064264e2e4", "player_id": "p5", "event_type": "session_end", "ts": 1796299247.665873}
+{"level": "L1", "session_id": "323732184b9d47fa8c4c32adfa60187d", "player_id": "p8", "event_type": "session_start", "ts": 1796301540.0}
+{"level": "L1", "x": 21.32, "y": 26.52, "cause": "fall", "session_id": "323732184b9d47fa8c4c32adfa60187d", "player_id": "p8", "event_type": "death", "ts": 1796301557.1978216}
+{"level": "L1", "x": 87.93, "y": 36.95, "session_id": "323732184b9d47fa8c4c32adfa60187d", "player_id": "p8", "event_type": "checkpoint", "ts": 1796301589.8151052}
+{"level": "L1", "time_s": 89.28, "session_id": "323732184b9d47fa8c4c32adfa60187d", "player_id": "p8", "event_type": "level_complete", "ts": 1796301629.279915}
+{"level": "L2", "reason": "completed", "session_id": "323732184b9d47fa8c4c32adfa60187d", "player_id": "p8", "event_type": "session_end", "ts": 1796301699.3046124}
+{"level": "L1", "session_id": "9bd39dac86d140619410cd158e9df135", "player_id": "p1", "event_type": "session_start", "ts": 1796116020.0}
+{"level": "L1", "x": 3.18, "y": 28.24, "cause": "enemy", "session_id": "9bd39dac86d140619410cd158e9df135", "player_id": "p1", "event_type": "death", "ts": 1796116061.3360372}
+{"level": "L1", "x": 34.84, "y": 87.97, "cause": "trap", "session_id": "9bd39dac86d140619410cd158e9df135", "player_id": "p1", "event_type": "death", "ts": 1796116080.1872082}
+{"level": "L1", "x": 52.75, "y": 73.66, "cause": "spikes", "session_id": "9bd39dac86d140619410cd158e9df135", "player_id": "p1", "event_type": "death", "ts": 1796116119.753439}
+{"level": "L1", "reason": "quit", "session_id": "9bd39dac86d140619410cd158e9df135", "player_id": "p1", "event_type": "session_end", "ts": 1796116178.2294037}
+{"level": "L1", "session_id": "5715bfb13f5c43ada5a43c6c9374de49", "player_id": "p2", "event_type": "session_start", "ts": 1796118240.0}
+{"level": "L1", "x": 96.2, "y": 17.66, "cause": "fall", "session_id": "5715bfb13f5c43ada5a43c6c9374de49", "player_id": "p2", "event_type": "death", "ts": 1796118268.8199825}
+{"level": "L1", "x": 96.56, "y": 14.48, "cause": "spikes", "session_id": "5715bfb13f5c43ada5a43c6c9374de49", "player_id": "p2", "event_type": "death", "ts": 1796118287.2280958}
+{"level": "L1", "x": 4.91, "y": 82.3, "cause": "fall", "session_id": "5715bfb13f5c43ada5a43c6c9374de49", "player_id": "p2", "event_type": "death", "ts": 1796118314.4496865}
+{"level": "L1", "x": 15.38, "y": 16.26, "session_id": "5715bfb13f5c43ada5a43c6c9374de49", "player_id": "p2", "event_type": "checkpoint", "ts": 1796118333.9911442}
+{"level": "L1", "time_s": 142.52, "session_id": "5715bfb13f5c43ada5a43c6c9374de49", "player_id": "p2", "event_type": "level_complete", "ts": 1796118382.515881}
+{"level": "L2", "reason": "completed", "session_id": "5715bfb13f5c43ada5a43c6c9374de49", "player_id": "p2", "event_type": "session_end", "ts": 1796118452.0907562}
+{"level": "L1", "session_id": "7184f7f060694209b3d61b6ededfbfa9", "player_id": "p3", "event_type": "session_start", "ts": 1796120220.0}
+{"level": "L1", "x": 21.05, "y": 43.34, "cause": "spikes", "session_id": "7184f7f060694209b3d61b6ededfbfa9", "player_id": "p3", "event_type": "death", "ts": 1796120261.8152676}
+{"level": "L1", "x": 20.5, "y": 79.39, "session_id": "7184f7f060694209b3d61b6ededfbfa9", "player_id": "p3", "event_type": "checkpoint", "ts": 1796120280.2312863}
+{"level": "L1", "time_s": 90.77, "session_id": "7184f7f060694209b3d61b6ededfbfa9", "player_id": "p3", "event_type": "level_complete", "ts": 1796120310.768274}
+{"level": "L2", "reason": "completed", "session_id": "7184f7f060694209b3d61b6ededfbfa9", "player_id": "p3", "event_type": "session_end", "ts": 1796120358.7918694}
+{"level": "L1", "session_id": "9e8d028d85c14c8580ae7e44a662db8e", "player_id": "p4", "event_type": "session_start", "ts": 1796122140.0}
+{"level": "L1", "x": 24.09, "y": 45.37, "cause": "trap", "session_id": "9e8d028d85c14c8580ae7e44a662db8e", "player_id": "p4", "event_type": "death", "ts": 1796122160.7335033}
+{"level": "L1", "x": 94.4, "y": 33.18, "session_id": "9e8d028d85c14c8580ae7e44a662db8e", "player_id": "p4", "event_type": "checkpoint", "ts": 1796122195.3045764}
+{"level": "L1", "reason": "quit", "session_id": "9e8d028d85c14c8580ae7e44a662db8e", "player_id": "p4", "event_type": "session_end", "ts": 1796122271.0803125}
+{"level": "L1", "session_id": "a2c27d244b2e44e7af88d74d170c90fc", "player_id": "p5", "event_type": "session_start", "ts": 1796124240.0}
+{"level": "L1", "x": 98.83, "y": 24.7, "cause": "spikes", "session_id": "a2c27d244b2e44e7af88d74d170c90fc", "player_id": "p5", "event_type": "death", "ts": 1796124282.3784137}
+{"level": "L1", "x": 60.72, "y": 18.68, "cause": "trap", "session_id": "a2c27d244b2e44e7af88d74d170c90fc", "player_id": "p5", "event_type": "death", "ts": 1796124321.5525653}
+{"level": "L1", "x": 73.44, "y": 18.97, "cause": "spikes", "session_id": "a2c27d244b2e44e7af88d74d170c90fc", "player_id": "p5", "event_type": "death", "ts": 1796124339.7891226}
+{"level": "L1", "x": 51.94, "y": 24.05, "session_id": "a2c27d244b2e44e7af88d74d170c90fc", "player_id": "p5", "event_type": "checkpoint", "ts": 1796124363.1512642}
+{"level": "L1", "time_s": 166.51, "session_id": "a2c27d244b2e44e7af88d74d170c90fc", "player_id": "p5", "event_type": "level_complete", "ts": 1796124406.5063848}
+{"level": "L2", "x": 72.44, "y": 17.13, "cause": "fall", "session_id": "a2c27d244b2e44e7af88d74d170c90fc", "player_id": "p5", "event_type": "death", "ts": 1796124433.2347486}
+{"level": "L2", "reason": "completed", "session_id": "a2c27d244b2e44e7af88d74d170c90fc", "player_id": "p5", "event_type": "session_end", "ts": 1796124510.736821}
+{"level": "L1", "session_id": "d58f83548fad4750a757832a1581e88a", "player_id": "p6", "event_type": "session_start", "ts": 1796126700.0}
+{"level": "L1", "x": 33.74, "y": 77.28, "cause": "spikes", "session_id": "d58f83548fad4750a757832a1581e88a", "player_id": "p6", "event_type": "death", "ts": 1796126720.183731}
+{"level": "L1", "reason": "quit", "session_id": "d58f83548fad4750a757832a1581e88a", "player_id": "p6", "event_type": "session_end", "ts": 1796126754.698554}
+{"level": "L1", "session_id": "34eaafa842ae45cb82a0774c14f658ca", "player_id": "p7", "event_type": "session_start", "ts": 1796128200.0}
+{"level": "L1", "x": 41.92, "y": 43.03, "cause": "trap", "session_id": "34eaafa842ae45cb82a0774c14f658ca", "player_id": "p7", "event_type": "death", "ts": 1796128222.086656}
+{"level": "L1", "x": 51.2, "y": 3.13, "cause": "trap", "session_id": "34eaafa842ae45cb82a0774c14f658ca", "player_id": "p7", "event_type": "death", "ts": 1796128246.4139943}
+{"level": "L1", "x": 4.18, "y": 15.79, "cause": "enemy", "session_id": "34eaafa842ae45cb82a0774c14f658ca", "player_id": "p7", "event_type": "death", "ts": 1796128289.8130438}
+{"level": "L1", "x": 79.28, "y": 30.32, "session_id": "34eaafa842ae45cb82a0774c14f658ca", "player_id": "p7", "event_type": "checkpoint", "ts": 1796128311.0620158}
+{"level": "L1", "reason": "quit", "session_id": "34eaafa842ae45cb82a0774c14f658ca", "player_id": "p7", "event_type": "session_end", "ts": 1796128354.6788516}
+{"level": "L1", "session_id": "e288d2ecb9684358b4bdbb2d5b4bdb1b", "player_id": "p8", "event_type": "session_start", "ts": 1796130900.0}
+{"level": "L1", "x": 72.18, "y": 53.25, "cause": "fall", "session_id": "e288d2ecb9684358b4bdbb2d5b4bdb1b", "player_id": "p8", "event_type": "death", "ts": 1796130924.6104186}
+{"level": "L1", "x": 25.54, "y": 70.51, "cause": "spikes", "session_id": "e288d2ecb9684358b4bdbb2d5b4bdb1b", "player_id": "p8", "event_type": "death", "ts": 1796130957.2260754}
+{"level": "L1", "x": 21.44, "y": 97.11, "session_id": "e288d2ecb9684358b4bdbb2d5b4bdb1b", "player_id": "p8", "event_type": "checkpoint", "ts": 1796130982.7802777}
+{"level": "L1", "time_s": 147.36, "session_id": "e288d2ecb9684358b4bdbb2d5b4bdb1b", "player_id": "p8", "event_type": "level_complete", "ts": 1796131047.3584712}
+{"level": "L2", "reason": "completed", "session_id": "e288d2ecb9684358b4bdbb2d5b4bdb1b", "player_id": "p8", "event_type": "session_end", "ts": 1796131084.280509}
+{"level": "L1", "session_id": "0a02439f3b0144578f49eff8de947c61", "player_id": "p1", "event_type": "session_start", "ts": 1796202060.0}
+{"level": "L1", "x": 56.07, "y": 57.46, "cause": "spikes", "session_id": "0a02439f3b0144578f49eff8de947c61", "player_id": "p1", "event_type": "death", "ts": 1796202092.656399}
+{"level": "L1", "x": 26.1, "y": 12.17, "session_id": "0a02439f3b0144578f49eff8de947c61", "player_id": "p1", "event_type": "checkpoint", "ts": 1796202113.7634737}
+{"level": "L1", "time_s": 129.98, "session_id": "0a02439f3b0144578f49eff8de947c61", "player_id": "p1", "event_type": "level_complete", "ts": 1796202189.9826808}
+{"level": "L2", "x": 2.42, "y": 84.12, "cause": "fall", "session_id": "0a02439f3b0144578f49eff8de947c61", "player_id": "p1", "event_type": "death", "ts": 1796202213.7870514}
+{"level": "L2", "reason": "completed", "session_id": "0a02439f3b0144578f49eff8de947c61", "player_id": "p1", "event_type": "session_end", "ts": 1796202279.6303518}
+{"level": "L1", "session_id": "f9833f9772ed4492bc514ada7474922c", "player_id": "p2", "event_type": "session_start", "ts": 1796204400.0}
+{"level": "L1", "x": 3.5, "y": 74.79, "cause": "fall", "session_id": "f9833f9772ed4492bc514ada7474922c", "player_id": "p2", "event_type": "death", "ts": 1796204427.3727965}
+{"level": "L1", "x": 9.46, "y": 93.32, "cause": "trap", "session_id": "f9833f9772ed4492bc514ada7474922c", "player_id": "p2", "event_type": "death", "ts": 1796204443.2460413}
+{"level": "L1", "x": 73.01, "y": 23.11, "cause": "trap", "session_id": "f9833f9772ed4492bc514ada7474922c", "player_id": "p2", "event_type": "death", "ts": 1796204466.1809206}
+{"level": "L1", "x": 97.11, "y": 92.44, "session_id": "f9833f9772ed4492bc514ada7474922c", "player_id": "p2", "event_type": "checkpoint", "ts": 1796204487.7641284}
+{"level": "L1", "reason": "quit", "session_id": "f9833f9772ed4492bc514ada7474922c", "player_id": "p2", "event_type": "session_end", "ts": 1796204534.7307003}
+{"level": "L1", "session_id": "33a045af171545aaaca79d2d8a6ed10a", "player_id": "p3", "event_type": "session_start", "ts": 1796206620.0}
+{"level": "L1", "x": 82.87, "y": 64.58, "cause": "enemy", "session_id": "33a045af171545aaaca79d2d8a6ed10a", "player_id": "p3", "event_type": "death", "ts": 1796206641.0041804}
+{"level": "L1", "reason": "quit", "session_id": "33a045af171545aaaca79d2d8a6ed10a", "player_id": "p3", "event_type": "session_end", "ts": 1796206716.7551944}
+{"level": "L1", "session_id": "1c4f3544aa5f44238f678560389e6067", "player_id": "p4", "event_type": "session_start", "ts": 1796208660.0}
+{"level": "L1", "x": 20.73, "y": 59.16, "cause": "spikes", "session_id": "1c4f3544aa5f44238f678560389e6067", "player_id": "p4", "event_type": "death", "ts": 1796208691.2290652}
+{"level": "L1", "x": 89.64, "y": 89.31, "session_id": "1c4f3544aa5f44238f678560389e6067", "player_id": "p4", "event_type": "checkpoint", "ts": 1796208718.8359647}
+{"level": "L1", "time_s": 132.63, "session_id": "1c4f3544aa5f44238f678560389e6067", "player_id": "p4", "event_type": "level_complete", "ts": 1796208792.6261456}
+{"level": "L2", "reason": "completed", "session_id": "1c4f3544aa5f44238f678560389e6067", "player_id": "p4", "event_type": "session_end", "ts": 1796208819.8346205}
+{"level": "L1", "session_id": "7f00f787751c46fba7dae52ef2c45ee1", "player_id": "p5", "event_type": "session_start", "ts": 1796210880.0}
+{"level": "L1", "x": 80.63, "y": 1.28, "cause": "spikes", "session_id": "7f00f787751c46fba7dae52ef2c45ee1", "player_id": "p5", "event_type": "death", "ts": 1796210908.1088748}
+{"level": "L1", "x": 16.44, "y": 39.19, "cause": "spikes", "session_id": "7f00f787751c46fba7dae52ef2c45ee1", "player_id": "p5", "event_type": "death", "ts": 1796210945.7195387}
+{"level": "L1", "x": 22.2, "y": 48.79, "session_id": "7f00f787751c46fba7dae52ef2c45ee1", "player_id": "p5", "event_type": "checkpoint", "ts": 1796210975.2735193}
+{"level": "L1", "reason": "quit", "session_id": "7f00f787751c46fba7dae52ef2c45ee1", "player_id": "p5", "event_type": "session_end", "ts": 1796210995.8396206}
+{"level": "L1", "session_id": "1eb0d7878bc44590a068eb59ad0c3c91", "player_id": "p6", "event_type": "session_start", "ts": 1796288460.0}
+{"level": "L1", "x": 22.01, "y": 37.33, "cause": "enemy", "session_id": "1eb0d7878bc44590a068eb59ad0c3c91", "player_id": "p6", "event_type": "death", "ts": 1796288484.0292575}
+{"level": "L1", "x": 57.56, "y": 7.36, "cause": "enemy", "session_id": "1eb0d7878bc44590a068eb59ad0c3c91", "player_id": "p6", "event_type": "death", "ts": 1796288511.9761486}
+{"level": "L1", "x": 86.11, "y": 61.87, "session_id": "1eb0d7878bc44590a068eb59ad0c3c91", "player_id": "p6", "event_type": "checkpoint", "ts": 1796288528.5740726}
+{"level": "L1", "time_s": 132.19, "session_id": "1eb0d7878bc44590a068eb59ad0c3c91", "player_id": "p6", "event_type": "level_complete", "ts": 1796288592.1852593}
+{"level": "L2", "reason": "completed", "session_id": "1eb0d7878bc44590a068eb59ad0c3c91", "player_id": "p6", "event_type": "session_end", "ts": 1796288639.959495}
+{"level": "L1", "session_id": "26ab2dfa85614e1ea11dc72c86b237e3", "player_id": "p1", "event_type": "session_start", "ts": 1796290860.0}
+{"level": "L1", "x": 11.71, "y": 63.16, "cause": "trap", "session_id": "26ab2dfa85614e1ea11dc72c86b237e3", "player_id": "p1", "event_type": "death", "ts": 1796290904.5135665}
+{"level": "L1", "x": 14.78, "y": 29.95, "cause": "trap", "session_id": "26ab2dfa85614e1ea11dc72c86b237e3", "player_id": "p1", "event_type": "death", "ts": 1796290926.59664}
+{"level": "L1", "x": 41.8, "y": 22.78, "cause": "spikes", "session_id": "26ab2dfa85614e1ea11dc72c86b237e3", "player_id": "p1", "event_type": "death", "ts": 1796290964.3173082}
+{"level": "L1", "x": 53.85, "y": 11.55, "session_id": "26ab2dfa85614e1ea11dc72c86b237e3", "player_id": "p1", "event_type": "checkpoint", "ts": 1796290981.8026936}
+{"level": "L1", "time_s": 163.93, "session_id": "26ab2dfa85614e1ea11dc72c86b237e3", "player_id": "p1", "event_type": "level_complete", "ts": 1796291023.9258249}
+{"level": "L2", "reason": "completed", "session_id": "26ab2dfa85614e1ea11dc72c86b237e3", "player_id": "p1", "event_type": "session_end", "ts": 1796291081.6835878}
+{"level": "L1", "session_id": "23263bec7dac4996ac42dab26236f1b4", "player_id": "p4", "event_type": "session_start", "ts": 1796293020.0}
+{"level": "L1", "x": 71.28, "y": 56.29, "cause": "enemy", "session_id": "23263bec7dac4996ac42dab26236f1b4", "player_id": "p4", "event_type": "death", "ts": 1796293062.5220447}
+{"level": "L1", "x": 19.97, "y": 41.86, "cause": "fall", "session_id": "23263bec7dac4996ac42dab26236f1b4", "player_id": "p4", "event_type": "death", "ts": 1796293098.3811052}
+{"level": "L1", "reason": "quit", "session_id": "23263bec7dac4996ac42dab26236f1b4", "player_id": "p4", "event_type": "session_end", "ts": 1796293122.8004284}
+{"level": "L1", "session_id": "bb109802f736422396ba797258d75439", "player_id": "p7", "event_type": "session_start", "ts": 1796294700.0}
+{"level": "L1", "x": 96.85, "y": 81.6, "cause": "fall", "session_id": "bb109802f736422396ba797258d75439", "player_id": "p7", "event_type": "death", "ts": 1796294718.4249575}
+{"level": "L1", "x": 41.11, "y": 57.39, "session_id": "bb109802f736422396ba797258d75439", "player_id": "p7", "event_type": "checkpoint", "ts": 1796294752.4983034}
+{"level": "L1", "time_s": 94.51, "session_id": "bb109802f736422396ba797258d75439", "player_id": "p7", "event_type": "level_complete", "ts": 1796294794.5089283}
+{"level": "L2", "x": 75.69, "y": 94.67, "cause": "trap", "session_id": "bb109802f736422396ba797258d75439", "player_id": "p7", "event_type": "death", "ts": 1796294814.3896708}
+{"level": "L2", "reason": "completed", "session_id": "bb109802f736422396ba797258d75439", "player_id": "p7", "event_type": "session_end", "ts": 1796294842.3251164}
+{"level": "L1", "session_id": "17da1f3625d746729f65dfbee31fa8e2", "player_id": "p2", "event_type": "session_start", "ts": 1796297400.0}
+{"level": "L1", "x": 26.72, "y": 5.64, "cause": "fall", "session_id": "17da1f3625d746729f65dfbee31fa8e2", "player_id": "p2", "event_type": "death", "ts": 1796297417.5406997}
+{"level": "L1", "x": 12.59, "y": 72.73, "cause": "fall", "session_id": "17da1f3625d746729f65dfbee31fa8e2", "player_id": "p2", "event_type": "death", "ts": 1796297455.607783}
+{"level": "L1", "x": 12.4, "y": 73.24, "session_id": "17da1f3625d746729f65dfbee31fa8e2", "player_id": "p2", "event_type": "checkpoint", "ts": 1796297488.6192422}
+{"level": "L1", "time_s": 147.12, "session_id": "17da1f3625d746729f65dfbee31fa8e2", "player_id": "p2", "event_type": "level_complete", "ts": 1796297547.1186378}
+{"level": "L2", "reason": "completed", "session_id": "17da1f3625d746729f65dfbee31fa8e2", "player_id": "p2", "event_type": "session_end", "ts": 1796297600.4401636}
+{"level": "L1", "session_id": "e6ad457bd0d84a5e8f3bbd962f826d4d", "player_id": "p5", "event_type": "session_start", "ts": 1796299320.0}
+{"level": "L1", "x": 67.93, "y": 85.57, "cause": "enemy", "session_id": "e6ad457bd0d84a5e8f3bbd962f826d4d", "player_id": "p5", "event_type": "death", "ts": 1796299345.8186548}
+{"level": "L1", "x": 63.36, "y": 34.35, "cause": "trap", "session_id": "e6ad457bd0d84a5e8f3bbd962f826d4d", "player_id": "p5", "event_type": "death", "ts": 1796299389.6718564}
+{"level": "L1", "x": 86.83, "y": 25.94, "session_id": "e6ad457bd0d84a5e8f3bbd962f826d4d", "player_id": "p5", "event_type": "checkpoint", "ts": 1796299408.2075505}
+{"level": "L1", "reason": "quit", "session_id": "e6ad457bd0d84a5e8f3bbd962f826d4d", "player_id": "p5", "event_type": "session_end", "ts": 1796299459.7278888}
+{"level": "L1", "session_id": "23436de39208435ca862243424e6752b", "player_id": "p8", "event_type": "session_start", "ts": 1796301600.0}
+{"level": "L1", "x": 93.78, "y": 83.03, "cause": "trap", "session_id": "23436de39208435ca862243424e6752b", "player_id": "p8", "event_type": "death", "ts": 1796301616.860922}
+{"level": "L1", "x": 58.66, "y": 99.6, "cause": "enemy", "session_id": "23436de39208435ca862243424e6752b", "player_id": "p8", "event_type": "death", "ts": 1796301646.892085}
+{"level": "L1", "x": 30.92, "y": 20.22, "cause": "spikes", "session_id": "23436de39208435ca862243424e6752b", "player_id": "p8", "event_type": "death", "ts": 1796301682.058373}
+{"level": "L1", "x": 18.06, "y": 64.34, "session_id": "23436de39208435ca862243424e6752b", "player_id": "p8", "event_type": "checkpoint", "ts": 1796301714.210861}
+{"level": "L1", "time_s": 153.89, "session_id": "23436de39208435ca862243424e6752b", "player_id": "p8", "event_type": "level_complete", "ts": 1796301753.893997}
+{"level": "L2", "reason": "completed", "session_id": "23436de39208435ca862243424e6752b", "player_id": "p8", "event_type": "session_end", "ts": 1796301790.252453}

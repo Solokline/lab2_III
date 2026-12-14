@@ -1,48 +1,139 @@
-"""Приёмник телеметрии: POST /events → SQLite (telemetry.db)."""
+"""FastAPI-сервер для приёма игровой телеметрии и сохранения в SQLite."""
 
+import json
 import sqlite3
+from collections.abc import AsyncIterator
+from contextlib import asynccontextmanager
 from pathlib import Path
+from typing import Any
 
 from fastapi import FastAPI
-from pydantic import BaseModel
+from pydantic import BaseModel, ConfigDict, Field
 
 DB = Path(__file__).resolve().parents[1] / "data" / "telemetry.db"
-DB.parent.mkdir(exist_ok=True)
-app = FastAPI(title="Telemetry ingest")
 
 
 class Event(BaseModel):
-    session_id: str
-    player_id: str
-    event_type: str
-    ts: float
+    """Общая модель игрового события."""
+
+    model_config = ConfigDict(extra="allow")
+
+    session_id: str = Field(min_length=1)
+    player_id: str = Field(min_length=1)
+    event_type: str = Field(min_length=1)
+    ts: float = Field(allow_inf_nan=False)
+
     level: str | None = None
-    x: float | None = None
-    y: float | None = None
-    payload: dict = {}
+    x: float | None = Field(default=None, allow_inf_nan=False)
+    y: float | None = Field(default=None, allow_inf_nan=False)
+
+    payload: dict[str, Any] = Field(default_factory=dict)
 
 
 def init_db() -> None:
-    with sqlite3.connect(DB) as c:
-        c.execute("""CREATE TABLE IF NOT EXISTS events(
-            id INTEGER PRIMARY KEY, session_id TEXT, player_id TEXT, event_type TEXT,
-            ts REAL, level TEXT, x REAL, y REAL, payload TEXT)""")
+    """Создаёт таблицу событий и необходимые индексы."""
+    DB.parent.mkdir(parents=True, exist_ok=True)
+
+    with sqlite3.connect(DB) as connection:
+        connection.execute(
+            """
+            CREATE TABLE IF NOT EXISTS events (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                session_id TEXT NOT NULL,
+                player_id TEXT NOT NULL,
+                event_type TEXT NOT NULL,
+                ts REAL NOT NULL,
+                level TEXT,
+                x REAL,
+                y REAL,
+                payload TEXT NOT NULL DEFAULT '{}'
+            )
+            """
+        )
+
+        connection.execute(
+            """
+            CREATE INDEX IF NOT EXISTS idx_events_session
+            ON events(session_id)
+            """
+        )
+
+        connection.execute(
+            """
+            CREATE INDEX IF NOT EXISTS idx_events_player
+            ON events(player_id)
+            """
+        )
+
+        connection.execute(
+            """
+            CREATE INDEX IF NOT EXISTS idx_events_type
+            ON events(event_type)
+            """
+        )
 
 
-@app.on_event("startup")
-def _startup() -> None:
+@asynccontextmanager
+async def lifespan(_: FastAPI) -> AsyncIterator[None]:
     init_db()
+    yield
+
+
+app = FastAPI(
+    title="Game Telemetry API",
+    lifespan=lifespan,
+)
+
+
+@app.get("/health")
+def health() -> dict[str, str]:
+    """Проверка доступности сервера."""
+    return {"status": "ok"}
 
 
 @app.post("/events", status_code=202)
-def ingest(events: list[Event]) -> dict:
-    import json
+def ingest(events: list[Event]) -> dict[str, int]:
+    """Принимает пакет событий и сохраняет его в SQLite."""
+    if not events:
+        return {"accepted": 0}
 
-    with sqlite3.connect(DB) as c:
-        c.executemany(
-            "INSERT INTO events(session_id,player_id,event_type,ts,level,x,y,payload) "
-            "VALUES(?,?,?,?,?,?,?,?)",
-            [(e.session_id, e.player_id, e.event_type, e.ts, e.level, e.x, e.y, json.dumps(e.payload))
-             for e in events],
+    rows = []
+
+    for event in events:
+        # Неизвестные заранее дополнительные поля сохраняются
+        # внутри JSON payload, а не теряются.
+        payload = dict(event.model_extra or {})
+        payload.update(event.payload)
+
+        rows.append(
+            (
+                event.session_id,
+                event.player_id,
+                event.event_type,
+                event.ts,
+                event.level,
+                event.x,
+                event.y,
+                json.dumps(payload, ensure_ascii=False),
+            )
         )
-    return {"accepted": len(events)}
+
+    with sqlite3.connect(DB) as connection:
+        connection.executemany(
+            """
+            INSERT INTO events (
+                session_id,
+                player_id,
+                event_type,
+                ts,
+                level,
+                x,
+                y,
+                payload
+            )
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+            """,
+            rows,
+        )
+
+    return {"accepted": len(rows)}
